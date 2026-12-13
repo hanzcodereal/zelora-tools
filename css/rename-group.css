@@ -1,0 +1,6 @@
+
+.gn-row{display:flex;gap:8px;align-items:center;margin:6px 0}
+.gn-row input{flex:1;min-width:0;margin:0}
+.gn-i{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font:700 .78rem system-ui,sans-serif;background:var(--panel2);border:1px solid var(--line)}
+.gn-row small{flex:none;color:var(--soft)}
+#gn-batch[hidden]{display:none}
