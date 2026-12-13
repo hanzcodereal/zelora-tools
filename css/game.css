@@ -1,0 +1,16 @@
+
+#gm-w{position:relative;max-width:360px;margin:auto}
+#gm-end{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;border-radius:16px;background:rgba(20,2,8,.86);animation:muncul .45s cubic-bezier(.2,1.6,.4,1) both}
+#gm-end b{font-size:4rem;animation:loncat 1s ease-in-out infinite}#gm-end h2{margin:6px 0;text-align:center;text-shadow:0 0 22px #ff2d46}
+#gm-pad{display:grid;grid-template-columns:repeat(3,74px);justify-content:center;gap:8px;margin-top:10px;touch-action:none}
+#gm-pad button{margin:0;height:60px;font-size:1.5rem;padding:0}
+#gm-menu{display:grid;grid-template-columns:1fr 1fr;gap:10px}#gm-menu button{height:84px;margin:0;animation:muncul .5s backwards}
+#gm-w[hidden],#gm-end[hidden],#gm-pad[hidden],#gm-menu[hidden],#gm-play[hidden]{display:none}
+#hz-pesta{position:fixed;inset:0;width:100%;height:100%;z-index:90;pointer-events:none}
+#hz-side.buka button{animation:geser .4s backwards}#hz-side.buka .hz-t:nth-child(2n) button{animation-delay:.07s}
+#hz-burger{animation:nyala 2.4s infinite}#hz-login form{animation:muncul .7s cubic-bezier(.2,1.5,.4,1) both}
+#qt-box{animation:nyala 2.8s infinite;border:1px solid #7a1424}#iqc-c,#gm-c{box-shadow:0 0 34px rgba(255,45,70,.45)}
+#ai-log p{animation:muncul .35s both}
+@keyframes muncul{from{opacity:0;transform:scale(.7) translateY(20px)}}
+@keyframes loncat{50%{transform:translateY(-14px) rotate(8deg) scale(1.12)}}
+@keyframes geser{from{opacity:0;transform:translateX(-30px)}}
