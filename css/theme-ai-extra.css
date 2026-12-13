@@ -1,0 +1,11 @@
+
+
+:root{--sp:cubic-bezier(.32,1.4,.5,1)}
+button{transition:transform .55s var(--sp),filter .3s}
+button:active{transform:scale(.95);transition-duration:.12s}
+.pencet{outline:0!important;box-shadow:0 0 0 4px rgba(34,211,238,.22)!important;transform:scale(.96)!important}
+.riak{animation-duration:.85s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+@keyframes pop{0%{opacity:0;transform:scale(.6) translateY(16px);filter:blur(8px)}60%{opacity:1;transform:scale(1.05)}100%{transform:none}}
+.tabs:not([hidden]) button{animation:pop .75s var(--sp) backwards}
+#hz-homebtn{display:none;position:fixed;top:12px;right:12px;z-index:55;width:auto;height:46px;margin:0;padding:0 18px;align-items:center;border-radius:99px;font-size:.84rem;font-weight:700;color:var(--ink);background:var(--panel);border:1px solid rgba(34,211,238,.45);box-shadow:0 0 24px -6px var(--glow);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body:has(#hz-login[hidden]):has(main:not([hidden])) #hz-homebtn{display:flex;animation:naik .7s var(--e) backwards}
