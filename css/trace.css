@@ -1,0 +1,5 @@
+
+.tr-pv{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:8px;overflow:auto;background:repeating-conic-gradient(rgba(128,128,128,.18) 0 25%,transparent 0 50%) 0 0/16px 16px}
+.tr-pv svg{display:block;max-width:100%;height:auto;margin:auto}
+#tr-orig{display:none;max-width:100%;max-height:180px;margin:10px auto 0;border-radius:12px}
+.tr-ed{font-size:.8rem;margin:6px 0 0}
