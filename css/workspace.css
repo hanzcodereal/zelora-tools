@@ -1,0 +1,20 @@
+
+
+#vw-host{position:relative;height:54vh;min-height:300px;max-height:620px;margin-top:12px;border:1px solid var(--line);border-radius:14px;overflow:hidden;touch-action:none;background:conic-gradient(#c8c8c8 25%,#fff 0 50%,#c8c8c8 0 75%,#fff 0) 0 0/20px 20px}
+#vw-host[data-bg="1"]{background:#fff}
+#vw-host[data-bg="2"]{background:#10131c}
+#vw-layers{max-height:210px;overflow:auto;margin-top:8px;padding:4px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
+#vw-layers:empty::before{content:"Belum ada layer. Buka SVG, tambah bentuk, atau pakai Pena.";display:block;padding:10px;font-size:.8rem;color:var(--soft)}
+.vw-row{display:flex;gap:6px;align-items:center;margin:3px 0}
+.vw-row button{margin:0;box-shadow:none;background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:6px 9px;width:auto;font-size:.78rem;font-weight:600;animation:none}
+.vw-row .vw-n{flex:1;min-width:0;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vw-row .vw-n[aria-pressed=true]{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on);border-color:var(--accent)}
+.vw-row .vw-e[aria-pressed=false]{opacity:.45}
+.vw-chip{flex:none;width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.35)}
+.vw-pad{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.vw-pad button{margin:0}
+#vw-code{min-height:140px;margin-top:8px}
+#at-cmp[hidden],#vw-smwrap[hidden]{display:none}
+#at-cmp{gap:10px}
+#at-cmp .pv{margin-top:6px}
+#at-cmp .pv img{display:block;width:100%;max-height:60vh;object-fit:contain}
