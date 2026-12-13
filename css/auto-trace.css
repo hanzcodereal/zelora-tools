@@ -1,0 +1,14 @@
+
+#at3-prog{margin-top:12px}
+.at3-track{height:8px;border-radius:99px;background:var(--panel2);overflow:hidden;border:1px solid var(--line)}
+#at3-bar{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .45s}
+#at3-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#at3-chips span{padding:3px 10px;border-radius:99px;font:700 .74rem/1.6 system-ui,sans-serif;background:var(--panel2);border:1px solid var(--line);color:var(--ink)}
+#at3-chips span.best{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#at3-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+#at3-stats div{padding:10px 6px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);text-align:center}
+#at3-stats b{display:block;font-size:1.1rem}
+#at3-stats span{font-size:.7rem;color:var(--soft)}
+#at3-stats[hidden],#at3-prog[hidden]{display:none}
+#at3-heat{display:block;width:100%;height:100%}
+@media(max-width:420px){#at3-stats{grid-template-columns:repeat(2,1fr)}}
