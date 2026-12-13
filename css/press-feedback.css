@@ -1,0 +1,16 @@
+
+.pencet{outline:2px solid #ff8a94!important;box-shadow:0 0 0 6px rgba(255,45,70,.25),0 0 30px #ff2d46!important;transform:scale(.94)!important}
+button{position:relative;overflow:hidden}#hz-burger{position:fixed}
+.riak{position:absolute;border-radius:50%;pointer-events:none;background:rgba(255,255,255,.45);transform:scale(0);animation:riak .6s ease-out forwards}
+@keyframes riak{to{transform:scale(1);opacity:0}}
+@keyframes masukin{from{opacity:0;transform:translateY(22px) scale(.95)}}
+@keyframes nyala{50%{box-shadow:0 0 34px rgba(255,45,70,.75);border-color:#ff6b78}}
+@keyframes kilau{0%,60%{background-position:200% 0}100%{background-position:-100% 0}}
+.hero{animation:masukin .6s both,nyala 3s .6s infinite}
+.tabs button{animation:masukin .5s backwards}
+.tabs button:nth-child(2n){animation-delay:.08s}.tabs button:nth-child(3n){animation-delay:.16s}
+.tabs button[aria-selected=true]{background:linear-gradient(110deg,#c2102a 35%,#ff7a85 50%,#c2102a 65%);background-size:300% 100%;animation:kilau 3s infinite}
+main>section:not([hidden]){animation:masukin .45s both}
+#qt-box{margin:0;padding:28px 18px;border-radius:18px;text-align:center;font-size:1.15rem;font-weight:700;background:linear-gradient(135deg,#5c0716,#150306)}
+#iqc-c{display:block;width:100%;max-width:340px;margin:14px auto;border-radius:18px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
