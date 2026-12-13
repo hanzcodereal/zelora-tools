@@ -1,0 +1,21 @@
+
+.v2m{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 4px}
+.v2m button{margin:0;padding:10px 6px;font-size:.84rem;background:var(--panel2);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.v2m button[aria-pressed=true]{background:var(--ai,linear-gradient(135deg,var(--accent),var(--accent2)));color:var(--on);border-color:var(--accent)}
+.v2-wrap{margin-top:12px;max-height:72vh;overflow:auto;border:1px solid var(--line);border-radius:14px;background:rgba(0,0,0,.25);-webkit-overflow-scrolling:touch}
+.v2-stage{position:relative;width:100%;user-select:none;-webkit-user-select:none;cursor:col-resize;line-height:0}
+.v2-lay{position:absolute;inset:0;pointer-events:none}
+.v2-lay img,.v2-lay svg{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none;-webkit-user-drag:none}
+.v2-stage.bg-checker .v2-lay{background:conic-gradient(#c8c8c8 25%,#fff 0 50%,#c8c8c8 0 75%,#fff 0) 0 0/20px 20px}
+.v2-stage.bg-white .v2-lay{background:#fff}
+.v2-stage.bg-black .v2-lay{background:#000}
+.v2-hnd{position:absolute;top:0;bottom:0;left:50%;width:48px;margin-left:-24px;z-index:3;cursor:ew-resize;touch-action:none;outline:0}
+.v2-hnd[hidden]{display:none}
+.v2-hnd::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.55),0 0 12px rgba(0,0,0,.55)}
+.v2-hnd span{position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:var(--ai,var(--accent));border:3px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.55);display:grid;place-items:center;color:var(--on);font:800 15px/1 system-ui,sans-serif;letter-spacing:-1px}
+.v2-hnd span::after{content:"\25C0\25B6";font-size:11px;letter-spacing:2px}
+.v2-hnd:focus-visible span{outline:2px solid var(--accent2);outline-offset:3px}
+.v2-tag{position:absolute;top:8px;z-index:2;padding:3px 10px;border-radius:99px;font:700 11px/1.5 system-ui,sans-serif;color:#fff;background:rgba(0,0,0,.62);pointer-events:none}
+.v2-tag.l{left:8px}.v2-tag.r{right:8px}
+.v2-tag[hidden]{display:none}
+.v2-hint{font-size:.78rem}
